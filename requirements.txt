@@ -1,0 +1,7 @@
+# Python deps (usually pre-installed on GNOME systems)
+# dbus-python   — pip install dbus-python   (or: sudo apt install python3-dbus)
+# PyGObject     — pip install PyGObject     (or: sudo apt install python3-gi)
+#
+# System tools (at least one required):
+# xdotool       — sudo apt install xdotool
+# ydotool       — sudo apt install ydotool

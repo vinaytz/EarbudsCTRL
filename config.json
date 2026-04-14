@@ -1,0 +1,25 @@
+{
+    "mappings": {
+        "play_pause": "right",
+        "next_track": "down",
+        "prev_track": "up"
+    },
+    "profiles": {
+        "slides": {
+            "play_pause": "right",
+            "next_track": "down",
+            "prev_track": "up"
+        },
+        "scroll": {
+            "play_pause": "space",
+            "next_track": "page_down",
+            "prev_track": "page_up"
+        },
+        "arrow_keys": {
+            "play_pause": "enter",
+            "next_track": "right",
+            "prev_track": "left"
+        }
+    },
+    "active_profile": "slides"
+}
